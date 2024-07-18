@@ -34,19 +34,19 @@ You need two assistant instances. One is the primary assistant instance, which w
 
 ### Create Main Assistant
 - Click `+Create` to create a new assistant
-  - Name it. (Or it will have a default `asst_blahblah...` something as a name.)
-  - **Instruction**: (Put the below sentences.)
+- Name it. (Or it will have a default `asst_blahblah...` something as a name.)
+- **Instruction**: (Put the below sentences.)
   ```txt
   You have a tool file_search to retrieve some information about the MagicMirror, the circumstances and your family or yourself. Answer the question as truthfully as possible, and if you're unsure, say, "Sorry, I don't know".
   ```
   **Instructions** are important. You can give more detailed instructions to help an assistant reply. However, careless instructions could cause unexpected behaviours or hallucinations.
   > If you have massive static pre-knowledge information, use `File search Tools`.
 
-  - **Model**: `gpt-4o` is recommended for the principal assistant. `gpt-3.5-turbo` or others might be acceptable, but the answer quality is not so good and heavy hallucinations might happen.
-  - **TOOLS** :
-    - **File search**: On. Then create your `knowledge.txt`, then upload the file as a `Vector Store` (See [[File search]] Section)
-    - **Code interpreter**: Off.
-  - Other options: Leave them as they are.
+- **Model**: `gpt-4o` is recommended for the principal assistant. `gpt-3.5-turbo` or others might be acceptable, but the answer quality is not so good and heavy hallucinations might happen.
+- **TOOLS** :
+  - **File search**: On. Then create your `knowledge.txt`, then upload the file as a `Vector Store` (See [[File search]] Section)
+  - **Code interpreter**: Off.
+- Other options: Leave them as they are.
 
 ### Create Sub Assistant
 - Click `+Create` to create a new assistant again.
