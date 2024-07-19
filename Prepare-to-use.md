@@ -56,7 +56,7 @@ You need two assistant instances. One is the primary assistant instance, which w
 - **TOOLS/File search**: You can import your preserved knowledge data as a file. But generally, there is no need for you.
 > To prevent misbehaviours or corruption, it would be better to keep it as pure as possible.
 
-### Tools/File search (`knowledge.txt`)
+## * Tools/File search (`knowledge.txt`)
 Unlike `ChatGPT,` your newborn AI assistant is not as smart as you expect. It doesn't know where you live or who you are, what it can do, or what time it is.
 
 You have to give basic information to teach the AI model.
