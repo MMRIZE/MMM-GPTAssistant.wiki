@@ -1,3 +1,3 @@
 Welcome to the MMM-GPTAssistant wiki!
 
-[[Prepare to use]]
+[[1. Prepare OPEN AI GPT]]
