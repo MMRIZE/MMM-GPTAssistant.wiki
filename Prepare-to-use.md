@@ -7,22 +7,22 @@ https://platform.openai.com
 # 2. Manage an Organization & Project
 ## - Settings: Organization / General
 https://platform.openai.com/settings/organization/general
-- Remember **Organization ID**. I think it will be needed later.
+- Remember **Organization ID**. You will need it later.
 - **Features and capabilities**
   - **Threads**: `Visible to organization owners`
   - **Usage dashboard visibility**: `Visible to organization owners`
 - Then `Save`
 
 ## - Settings: Organization / Billing
-You may need the `paid-plan` for advanced features like `GPT-4o`.
+You may need the `paid-plan` for advanced features of `GPT-4`.
 
-Anyway, I think paying only 10 or 20 USD/EUR per month would be enough for a typical daily usage. You can limit your usage to your budget or schedule.
+Anyway, I think paying only 10 USD/EUR per month would be enough for a typical daily usage. You can limit your usage to your budget or schedule.
 
 See the [Usage tiers & rate limits](https://platform.openai.com/docs/guides/rate-limits)
 
 ## - Settings: Project / General
 If you haven't created a new dedicated project, you can do so by clicking the `+Create Project` button.
-- Remember `Project ID`. I think it will be needed later.
+- Remember `Project ID`. You will need it later.
 
 # 3. Create TWO Assistants for the module.
 https://platform.openai.com/assistants
