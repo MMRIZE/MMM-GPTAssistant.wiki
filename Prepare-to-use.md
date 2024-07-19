@@ -42,15 +42,35 @@ You need two assistant instances. One is the primary assistant instance, which w
   **Instructions** are important. You can give more detailed instructions to help an assistant reply. However, careless instructions could cause unexpected behaviours or hallucinations.
   > If you have massive static pre-knowledge information, use `File search Tools`.
 
-- **Model**: `gpt-4o` is recommended for the principal assistant. `gpt-3.5-turbo` or others might be acceptable, but the answer quality is not so good and heavy hallucinations might happen.
+- **Model**: `gpt-4o-mini` is recommended for the principal assistant. It is the most efficient, recent and powerful enough AI model of what OpenAI has. `gpt-3.5-turbo` or others might be acceptable, but the answer quality is not so good and heavy hallucinations might happen.
 - **TOOLS** :
   - **File search**: On. Then create your `knowledge.txt`, then upload the file as a `Vector Store` (See [[File search]] Section)
   - **Code interpreter**: Off.
 - Other options: Leave them as they are.
 
 ### Create Sub Assistant
-- Click `+Create` to create a new assistant again.
+- Click `+Create` to create another new assistant again.
 - Name it.
-- Use Model `GPT-3.5-turbo`. (You can also use `GPT-4o, ' but GPT-3.5 would be enough.)
+- Use Model `GPT-4o-mini`.
 - Other options: Leave them as they are.
-- **TOOLS/File search**: You can import your preserved knowledge data as a file. But generally, there is no need.
+- **TOOLS/File search**: You can import your preserved knowledge data as a file. But generally, there is no need for you.
+> To prevent misbehaviours or corruption, it would be better to keep it as pure as possible.
+
+### Tools/File search (`knowledge.txt`)
+Unlike `ChatGPT,` your newborn AI assistant is not as smart as you expect. It doesn't know where you live or who you are, what it can do, or what time it is.
+
+You have to give basic information to teach the AI model.
+The file uploaded for the `File search` in the Vector store is an extended instruction for AI. You can describe many things here. For example;
+- About you. : Your name, birthday, job, address, language, country, interests, ...
+- About your relations. : Members of your family, friends, mates, ...
+- About MagicMirror. : Location, Timezone, preferred language, environments,  ... (Available features would be provided by `function_calls`. It will be explained later.)
+- About Manner and Tone. The style of the conversation, characteristics, ...
+- And any knowledge. : You can also put the recipes for Grandma or the timetable for the children's school.
+
+> `File search` should be used for the long-term fixed, static information only. If you need real-time or dynamic data, use `function_calls`. 
+
+Remember, if you haven't told the knowledge, AI cannot do anything. 
+```txt
+How many days leave for brother Loui's birthday?
+```
+AI should know 1) What date today is and 2) When is Loui's birthday to answer this question.
