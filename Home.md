@@ -1,4 +1,4 @@
-[[Install & Configure]]
+[[1. Install & Configure]]
 
   1. [[Install]]
 
@@ -8,13 +8,13 @@
 
   4. [[Configure]]
 
-[[How to Use]]
+[[2. How to Use]]
 
   1. [[By User's voice]]
 
   2. [[With MMM-TelegramBot]]
 
-[[For Expert]]
+[[3. For Expert]]
 
   1. [[Usage from the 3rd party module]]
 
